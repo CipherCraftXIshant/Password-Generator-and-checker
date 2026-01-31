@@ -1,19 +1,10 @@
-# React + Vite
+This is a password Generator and its Strength Checker app , where you can form your own password and check its strength.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+<img width="757" height="746" alt="Screenshot 2026-01-31 at 10 03 44 AM" src="https://github.com/user-attachments/assets/aab1d800-4630-4a3f-9405-df9cd3001478" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img width="717" height="744" alt="Screenshot 2026-01-31 at 10 04 35 AM" src="https://github.com/user-attachments/assets/8ef649ed-7a48-4632-b901-50d171552d30" />
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Password-Generator
-# Password-Generator
-# Password-Generator-and-checker
+tech stack - 
+Frontend -> React , Tailwind
+Version Control -> git
