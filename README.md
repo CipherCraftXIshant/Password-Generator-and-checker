@@ -1,3 +1,7 @@
+
+**Check live Demo here:-**
+https://password-generatorchecker.vercel.app
+
 This is a password Generator and its Strength Checker app , where you can form your own password and check its strength.
 
 
